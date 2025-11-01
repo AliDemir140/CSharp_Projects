@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Odev_24_05/1.0.0": {
+        "runtime": {
+          "Odev_24_05.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Odev_24_05/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
